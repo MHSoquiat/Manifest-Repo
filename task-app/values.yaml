@@ -1,0 +1,27 @@
+# Global settings
+global:
+  environment: development
+
+# Frontend configuration
+frontend:
+  image:
+    repository: registry.gitlab.com/sokii1/app-pipeline/frontend
+    tag: v2.0.0
+  service:
+    type: ClusterIP
+    port: 80  # Using React's dev server port
+
+# Backend configuration
+backend:
+  image:
+    repository: registry.gitlab.com/sokii1/app-pipeline/backend
+    tag: v1.0.0
+  service:
+    type: ClusterIP
+    port: 3000
+
+# Database configuration
+database:
+  image:
+    repository: postgres
+    tag: "13-alpine"
