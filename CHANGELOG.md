@@ -2,6 +2,22 @@
 
 All notable changes and updates to this repository will be documented in this file.
 
+## [1.3.0] - 2025-10-04
+
+### Fixed
+- **ingress.yaml**: changed backend ports from 3000 -> 5000
+- **values.yaml**: changed backend ports from 3000 -> 5000
+- **frontend-deployment.yaml**: changed REACT_APP_API_URL
+- **backend-service.yaml**: changed backend ports from 3000 -> 5000
+
+### Added
+- **database-init-sql.yaml**: added CREATE EXTENSION IF NOT EXISTS "pgcrypto";
+- **backend-deployment.yaml**: added imagePullSecrets and changed backend ports from 3000 -> 5000
+
+### External
+- **etc/hosts**: changed minikube ip -> 127.0.0.1 task.local
+- **minikube tunnel**: to make ingress work, enable minikube tunnel command
+
 ## [1.2.0] - 2025-10-01
 
 ### Added
