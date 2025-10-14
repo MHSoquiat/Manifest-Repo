@@ -2,6 +2,13 @@
 
 All notable changes and updates to this repository will be documented in this file.
 
+## [1.3.1] - 2025-10-14
+
+### Patch
+- **ingress.yaml**: Added ingress for Azure Kubernetes Service
+- **database-deployment.yaml**: Added patch configuration to handle changes from ingress
+- **frontend-deployment.yaml**: Changed the REACT_APP_API_URL link
+
 ## [1.3.0] - 2025-10-04
 
 ### Fixed

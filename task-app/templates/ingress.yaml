@@ -1,12 +1,42 @@
+# Local development ingress configuration
+# apiVersion: networking.k8s.io/v1
+# kind: Ingress
+# metadata:
+#   name: task-app-ingress
+#   namespace: task-app
+# spec:
+#   ingressClassName: nginx
+#   rules:
+#     - host: task.local
+#       http:
+#         paths:
+#           - path: /
+#             pathType: Prefix
+#             backend:
+#               service:
+#                 name: frontend
+#                 port:
+#                   number: 3000
+#           - path: /api
+#             pathType: Prefix
+#             backend:
+#               service:
+#                 name: backend
+#                 port:
+#                   number: 5000
+
+# Ingress configuration for cloud deployment (AKS)
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
   name: task-app-ingress
   namespace: task-app
+  annotations:
+    kubernetes.io/ingress.class: nginx
 spec:
-  ingressClassName: nginx
+  ingressClassName: webapprouting.kubernetes.azure.com
   rules:
-    - host: task.local
+    - host: task.52.230.51.67.nip.io
       http:
         paths:
           - path: /
