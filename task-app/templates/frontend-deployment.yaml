@@ -21,4 +21,6 @@ spec:
         - containerPort: 3000
         env:
         - name: REACT_APP_API_URL
-          value: "http://task.local/api"
+          value: "http://task.52.230.51.67.nip.io/api"
+        # - name: REACT_APP_API_URL
+        #   value: "http://task.local/api"
