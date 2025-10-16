@@ -2,6 +2,11 @@
 
 All notable changes and updates to this repository will be documented in this file.
 
+## [1.3.2] - 2025-10-16
+
+### Patch
+- **ingress.yaml**: removed annotations or old style annotation
+
 ## [1.3.1] - 2025-10-14
 
 ### Patch

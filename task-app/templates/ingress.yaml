@@ -31,8 +31,6 @@ kind: Ingress
 metadata:
   name: task-app-ingress
   namespace: task-app
-  annotations:
-    kubernetes.io/ingress.class: nginx
 spec:
   ingressClassName: webapprouting.kubernetes.azure.com
   rules:
