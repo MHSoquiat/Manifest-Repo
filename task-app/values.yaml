@@ -5,7 +5,7 @@ global:
 frontend:
   image:
     repository: registry.gitlab.com/sokii1/app-pipeline/frontend
-    tag: 0dda2
+    tag: f0231
   service:
     type: ClusterIP
     port: 3000 # Using React's dev server port
