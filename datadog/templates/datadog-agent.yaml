@@ -1,0 +1,26 @@
+apiVersion: datadoghq.com/v2alpha1
+kind: DatadogAgent
+metadata:
+  name: datadog
+  namespace: datadog
+spec:
+  global:
+    site: datadoghq.com
+    clusterName: strat-proj
+    credentials:
+      apiSecret:
+        secretName: datadog-credentials
+        keyName: api-key
+      appKeySecret:
+        secretName: datadog-credentials
+        keyName: app-key
+  features:
+    logCollection:
+      enabled: true
+    apm:
+      enabled: true
+    process:
+      enabled: true
+  providers:
+    aks:
+      enabled: true

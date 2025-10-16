@@ -1,0 +1,5 @@
+apiVersion: v2
+name: datadog
+description: Observability for Azure Kubernetes Service (AKS) with Datadog
+version: 0.1.0
+appVersion: "1.0.0"

@@ -2,7 +2,10 @@
 
 All notable changes and updates to this repository will be documented in this file.
 
-## [1.3.2] - 2025-10-16
+## [1.4.0] - 2025-10-16
+
+### Added 
+- **Datadog**: Added datadog 
 
 ### Patch
 - **ingress.yaml**: removed annotations or old style annotation
