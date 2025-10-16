@@ -5,7 +5,7 @@ metadata:
   namespace: datadog
 spec:
   global:
-    site: datadoghq.com
+    site: us5.datadoghq.com
     clusterName: strat-proj
     credentials:
       apiSecret:
