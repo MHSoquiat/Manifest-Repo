@@ -9,7 +9,9 @@ All notable changes and updates to this repository will be documented in this fi
 
 ### Patch
 - **ingress.yaml**: removed annotations or old style annotation
-- **datadog-agent.yaml**: Enabling APM Tracing
+- **datadog-agent.yaml**: Enabling APM Tracing and added required ENV
+- **backend-deployment.yaml**: added required env variables for datadog
+
 
 ## [1.3.1] - 2025-10-14
 
