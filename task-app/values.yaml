@@ -13,7 +13,7 @@ frontend:
 backend:
   image:
     repository: registry.gitlab.com/sokii1/app-pipeline/backend
-    tag: "66219"
+    tag: "191e2"
   service:
     type: ClusterIP
     port: 5000
