@@ -37,13 +37,6 @@ spec:
     - host: task.52.230.51.67.nip.io
       http:
         paths:
-          - path: /
-            pathType: Prefix
-            backend:
-              service:
-                name: frontend
-                port:
-                  number: 3000
           - path: /api
             pathType: Prefix
             backend:
@@ -51,3 +44,10 @@ spec:
                 name: backend
                 port:
                   number: 5000
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: frontend
+                port:
+                  number: 3000
