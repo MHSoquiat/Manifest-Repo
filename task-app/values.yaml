@@ -1,22 +1,24 @@
-# Global settings
 global:
   environment: development
+
 # Frontend configuration
 frontend:
   image:
-    repository: registry.gitlab.com/sokii1/app-pipeline/frontend
-    tag: f0231
+    repository: <Container-Registry-URL>
+    tag: <Image-Tag>
   service:
     type: ClusterIP
-    port: 3000 # Using React's dev server port
+    port: 3000 
+
 # Backend configuration
 backend:
   image:
-    repository: registry.gitlab.com/sokii1/app-pipeline/backend
-    tag: cc770
+    repository: <Container-Registry-URL>
+    tag: <Image-Tag>
   service:
     type: ClusterIP
     port: 5000
+    
 # Database configuration
 database:
   image:
